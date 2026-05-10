@@ -1,0 +1,6 @@
+{
+  "name": "Organizador de Estudos",
+  "description": "Um planejador semanal de estudos minimalista e focado, com suporte a drag and drop e organização por matérias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

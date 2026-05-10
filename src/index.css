@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-app-bg: #131317;
+  --color-app-sidebar: #201f23;
+  --color-app-surface: #2a292d;
+  --color-app-surface-hover: #353438;
+  --color-app-border: #46464f;
+  --color-app-primary: #6366f1;
+  --color-app-primary-glow: rgba(99, 102, 241, 0.3);
+  --color-app-text: #e4e1ed;
+  --color-app-text-muted: #c7c4d7;
+  
+  --font-sans: "Inter", "Geist", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-app-bg text-app-text antialiased overflow-hidden;
+  }
+}
+
+/* Custom scrollbar for deep dark theme */
+::-webkit-scrollbar {
+  @apply w-1.5 h-1.5;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-app-border/50 rounded-full hover:bg-app-border/80;
+}
