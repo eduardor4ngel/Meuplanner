@@ -1,11 +1,152 @@
-<div align="center">
+# 🗂️ Planner Web Gratuito
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Um planner online simples, moderno e gratuito feito para ajudar qualquer pessoa a organizar tarefas, metas e rotina diretamente pelo navegador.
 
-  <h1>Built with AI Studio</h2>
+O projeto foi criado para funcionar em:
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+* 💻 Computadores
+* 📱 Celulares
+* 📲 Tablets
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Sem necessidade de instalar aplicativos.
 
-</div>
+---
+
+# ✨ Funcionalidades
+
+* ✅ Sistema de tarefas
+* 📝 Organização diária
+* 📅 Planejamento semanal
+* 🎯 Metas e objetivos
+* 💾 Salvamento automático
+* ⚡ Interface rápida e leve
+* 🌙 Suporte a modo escuro
+* 📱 Compatível com dispositivos móveis
+* ☁️ Hospedagem gratuita via GitHub Pages
+
+---
+
+# 🚀 Como criar seu próprio Planner
+
+## 1. Faça um Fork do repositório
+
+Clique em:
+
+```txt
+Fork → Create fork
+```
+
+Isso criará uma cópia do projeto na sua conta do GitHub.
+
+---
+
+## 2. Ative o GitHub Pages
+
+Dentro do repositório, vá em:
+
+```txt
+Settings → Pages
+```
+
+Em seguida configure:
+
+```txt
+Source → Deploy from a branch
+```
+
+Selecione:
+
+```txt
+Branch: main
+Folder: /root
+```
+
+Depois clique em:
+
+```txt
+Save
+```
+
+---
+
+## 3. Aguarde a publicação
+
+Após alguns minutos, seu planner estará disponível em:
+
+```txt
+https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO
+```
+
+---
+
+# 📱 Usando no celular
+
+Você pode adicionar o planner à tela inicial e usar como um aplicativo.
+
+No navegador do celular:
+
+```txt
+Compartilhar → Adicionar à tela inicial
+```
+
+---
+
+# 🛠️ Personalização
+
+Você pode modificar:
+
+* cores
+* fontes
+* layout
+* temas
+* animações
+* funcionalidades
+* sistema de organização
+
+Tudo diretamente nos arquivos do projeto.
+
+---
+
+# 💾 Armazenamento
+
+O planner utiliza:
+
+```txt
+LocalStorage
+```
+
+Isso significa que suas informações ficam salvas diretamente no navegador.
+
+---
+
+# ☁️ Hospedagem Gratuita
+
+Você também pode hospedar gratuitamente usando:
+
+* [GitHub Pages](https://pages.github.com?utm_source=chatgpt.com)
+* [Vercel](https://vercel.com?utm_source=chatgpt.com)
+* [Netlify](https://www.netlify.com?utm_source=chatgpt.com)
+
+---
+
+# 🌍 Objetivo do Projeto
+
+A ideia deste projeto é permitir que qualquer pessoa possa:
+
+* ter um planner online gratuito
+* criar sua própria versão
+* personalizar totalmente a interface
+* acessar de qualquer dispositivo
+
+Tudo de forma simples e acessível.
+
+---
+
+# ⭐ Apoie o Projeto
+
+Se gostou:
+
+* deixe uma estrela no repositório
+* faça melhorias
+* crie forks
+* compartilhe com outras pessoas
