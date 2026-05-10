@@ -9,7 +9,7 @@ O projeto foi criado para funcionar em:
 * 📲 Tablets
 
 Sem necessidade de instalar aplicativos.
-
+<img width="1917" height="867" alt="Captura de tela 2026-05-10 195704" src="https://github.com/user-attachments/assets/07a7e199-c59f-4eef-a2f3-265a6d2a34be" />
 ---
 
 # ✨ Funcionalidades
